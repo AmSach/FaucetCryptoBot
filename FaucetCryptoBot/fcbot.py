@@ -472,7 +472,7 @@ class FaucetCryptoBot:
                     _apxs = grid.find_elements_by_tag_name("a")
                     for _apx in _apxs:
                         self.driver.click(_apx)
-            except:
+            except Exception:
                 pass
 
         except Exception as e:
